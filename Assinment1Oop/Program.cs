@@ -28,7 +28,7 @@ namespace Assinment1Oop
             */
             #endregion
 
-            #region Q2 B
+            #region Q1 B
             //b) What happens when a Customer variable is copied into another variable and one variable modifies the object
 
             /*
