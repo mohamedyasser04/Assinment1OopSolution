@@ -46,7 +46,7 @@ namespace Assinment1Oop
             */
             #endregion
 
-            #region Q2 A
+            #region Q2 
             //a) Identify at least three problems with this design from an encapsulation perspective.
             /* 1. No Data Validation : Because the fields are Public
              * 2.Lack of control 
